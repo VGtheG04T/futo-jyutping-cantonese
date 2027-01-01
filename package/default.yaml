@@ -1,0 +1,10 @@
+# Rime default config for the FUTO Jyutping package.
+config_version: "1.0"
+
+schema_list:
+  - schema: luna_pinyin
+  - schema: luna_pinyin_simp
+  - schema: jyut6ping3
+
+menu:
+  page_size: 9
