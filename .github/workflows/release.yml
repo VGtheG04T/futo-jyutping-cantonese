@@ -1,0 +1,23 @@
+name: Build and release dictionary
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build .dict package
+        run: python3 build.py
+      - name: Publish release with .dict attached
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VERSION="$(sed -n 's/.* v\([0-9.]*\)$/\1/p' package/FUTOKeyboard_ChineseDictionary_Name)"
+          gh release create "v$VERSION" dist/*.dict \
+            --title "FUTO Jyutping Cantonese v$VERSION" \
+            --notes "Download the .dict file below and open it with FUTO Keyboard (do not extract it). Install instructions are in the README." \
+          || gh release upload "v$VERSION" dist/*.dict --clobber
