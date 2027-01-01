@@ -12,6 +12,8 @@ sort: by_weight
 vocabulary: essay-cantonese
 import_tables:
   - jyut6ping3.chars
-  - jyut6ping3.words
+  - jyut6ping3.words1
+  - jyut6ping3.words2
+  - jyut6ping3.words3
   - jyut6ping3.lettered
 ...

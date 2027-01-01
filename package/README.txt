@@ -1,4 +1,4 @@
-Jyutping 粵拼 (Cantonese) dictionary for FUTO Keyboard — v1.1
+Jyutping 粵拼 (Cantonese) dictionary for FUTO Keyboard — v1.2
 ==============================================================
 
 WHAT THIS IS
@@ -11,7 +11,7 @@ optional.
 
 INSTALL
 1. Update FUTO Keyboard to a version with Chinese input (0.1.28+).
-2. Open FUTO-Jyutping-Cantonese-v1.1.dict with FUTO Keyboard (do NOT extract it — it is a ZIP inside, but FUTO only registers for .dict files) (tap the file
+2. Open FUTO-Jyutping-Cantonese-v1.2.dict with FUTO Keyboard (do NOT extract it — it is a ZIP inside, but FUTO only registers for .dict files) (tap the file
    in your Files/Downloads app and choose FUTO Keyboard), or import it
    from FUTO settings > Languages & Models > Chinese > Dictionary.
    Confirm the import. It replaces the Chinese (Pinyin) dictionary —
